@@ -7,13 +7,13 @@
 <td align="center">
 <img src="https://avatars.githubusercontent.com/u/0?v=4" width="100" /><br />
 <b>Главный голубевод</b><br />
-<a href="https://github.com/your-username">@your-username</a><br />
+<a href="https://github.com/Volcharaitsme">@Volcharaitsme</a><br />
 <sub>Fullstack, DevOps</sub>
 </td>
 <td align="center">
 <img src="https://avatars.githubusercontent.com/u/0?v=4" width="100" /><br />
 <b>Зам по семечкам</b><br />
-<a href="https://github.com/friend">@friend</a><br />
+<a href="https://github.com/MrDeryf">@MrDeryf</a><br />
 <sub>Backend, QA</sub>
 </td>
 </tr>
@@ -54,8 +54,8 @@
 
 | День | Дежурный голубь | Ответственный человек |
 |------|-----------------|----------------------|
-| Пн | Геннадий | @your-username |
-| Вт | Валентина | @friend |
-| Ср | Борис | @your-username |
+| Пн | Геннадий | @Volcharaitsme |
+| Вт | Валентина | @MrDeryf |
+| Ср | Борис | @Volcharaitsme |
 | Чт | — | Выходной (голуби тоже устают) |
-| Пт | Геннадий | @friend |
+| Пт | Геннадий | @MrDeryf |
