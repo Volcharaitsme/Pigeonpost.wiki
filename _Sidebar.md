@@ -16,9 +16,9 @@
 
 **🔗 Полезные ссылки**
 
-- [Репозиторий](https://github.com/your-username/pigeonpost)
-- [Issues](https://github.com/your-username/pigeonpost/issues)
-- [Actions](https://github.com/your-username/pigeonpost/actions)
+- [Репозиторий](https://github.com/your-username/Pigeonpost)
+- [Issues](https://github.com/Volcharaitsme/Pigeonpost/issues)
+- [Actions](https://github.com/your-username/Pigeonpost/actions)
 
 ---
 
