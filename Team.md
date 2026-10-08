@@ -5,13 +5,13 @@
 <table>
 <tr>
 <td align="center">
-<img src="https://avatars.githubusercontent.com/u/0?v=4" width="100" /><br />
+<img src="https://github.com/account" width="100" /><br />
 <b>Главный голубевод</b><br />
 <a href="https://github.com/Volcharaitsme">@Volcharaitsme</a><br />
 <sub>Fullstack, DevOps</sub>
 </td>
 <td align="center">
-<img src="https://avatars.githubusercontent.com/u/0?v=4" width="100" /><br />
+<img src="https://avatars.githubusercontent.com/u/143837934?v=4" width="100" /><br />
 <b>Зам по семечкам</b><br />
 <a href="https://github.com/MrDeryf">@MrDeryf</a><br />
 <sub>Backend, QA</sub>
