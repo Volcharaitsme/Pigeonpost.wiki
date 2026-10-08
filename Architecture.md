@@ -11,13 +11,17 @@ graph TD
     C --> F[(🗄️ SQLite DB)]
     D --> F
     E --> F
-    C -->|Push| G[🔔 Alert Service]
+    C -->|Push| G[ Alert Service]
     G -->|Telegram Bot| H[📱 Хозяин голубя]
     
-    style A fill:#f9f,stroke:#333,stroke-width:2px
-    style B fill:#bbf,stroke:#333,stroke-width:2px
-    style F fill:#bfb,stroke:#333,stroke-width:2px
-    style G fill:#fbb,stroke:#333,stroke-width:2px
+    style A fill:#f9f,stroke:#333,stroke-width:2px,color:#000
+    style B fill:#bbf,stroke:#333,stroke-width:2px,color:#000
+    style C fill:#333,stroke:#aaa,stroke-width:1px,color:#fff
+    style D fill:#333,stroke:#aaa,stroke-width:1px,color:#fff
+    style E fill:#333,stroke:#aaa,stroke-width:1px,color:#fff
+    style F fill:#bfb,stroke:#333,stroke-width:2px,color:#000
+    style G fill:#fbb,stroke:#333,stroke-width:2px,color:#000
+    style H fill:#333,stroke:#aaa,stroke-width:1px,color:#fff
 ```
 
 ## 🧩 Модули системы
