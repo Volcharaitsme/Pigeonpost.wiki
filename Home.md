@@ -4,7 +4,7 @@
 
 <div align="center">
 
-![PigeonPost Logo](https://img.shields.io/badge/PigeonPost-v1.0.0-blue?style=for-the-badge&logo=github)
+![PigeonPost](https://img.shields.io/badge/PigeonPost-v1.0.0-blue?style=for-the-badge&logo=github)
 ![Build](https://img.shields.io/badge/build-passing-brightgreen?style=for-the-badge)
 ![Tests](https://img.shields.io/badge/tests-6%20passed-success?style=for-the-badge)
 ![License](https://img.shields.io/badge/license-MIT-orange?style=for-the-badge)
@@ -50,3 +50,42 @@ git clone https://github.com/your-username/pigeonpost.git
 cd pigeonpost
 pip install -r requirements.txt
 uvicorn main:app --reload
+```
+
+Открой в браузере: [http://localhost:8000](http://localhost:8000)
+
+---
+
+## ⚠️ Важные предупреждения
+
+> [!WARNING]
+> Голубь Геннадий может доставить посылку не туда. Это не баг.
+
+> [!NOTE]
+> Все голуби работают на добровольной основе за семечки.
+
+> [!TIP]
+> Для лучшей надёжности используйте голубя Валентину (reliability = 0.95).
+
+---
+
+## 📊 Статистика проекта
+
+```mermaid
+pie title Распределение статусов голубей
+    "Отдыхает" : 45
+    "Летит" : 25
+    "Ест семки" : 15
+    "Заблудился" : 10
+    "Сбит тапком" : 5
+```
+
+---
+
+<div align="center">
+
+*Сделано с 💩 и ❤️ командой PigeonPost*
+
+[⬆ Наверх](#pigeonpost)
+
+</div>
